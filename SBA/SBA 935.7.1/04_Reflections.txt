@@ -1,0 +1,20 @@
+## Describe the manual changes you made ##
+
+The manual corrections I made were to the revenue formatting by adding two decimal places. Specifically updating
+480 on ORD-102 to 480.00 and 930 on ORD-108 to 930.00 so the whole column matched. I also changed the wording 
+of the notes for ORD-103 and ORD-105 to more clearly state that those cells were left empty.
+
+## Why was Human Validation necessary in this scenario ##
+
+Human validation is necessary in this scenario because AI could hallucinate, create data that is not accurate, 
+or miss edge cases like the ambiguous dates on ORD-104 and ORD-107, where the month and day could be swapped depending
+on the format being used. Having a person verify all the data and look over any changes helps prevent those mistakes 
+from being pushed further.
+
+## Did using AI save you time compared to completing the task entirely from scratch ##
+
+In this situation, AI definitely saves you time. Instead of going through the entire table piece by piece, you can 
+prompt AI with how you want it to standardize the data across formatting, casing, and converting the data. 
+Even for a small spreadsheet like this, using AI to help standardize everything saves you quite a bit of time. 
+I would estimate it would have taken me 20 to 30 minutes to go through and make sure everything is accurate and 
+formatted correctly, but with AI, I can just take 5 to 10 minutes to come up with an accurate and detailed prompt.

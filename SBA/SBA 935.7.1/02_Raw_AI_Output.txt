@@ -1,0 +1,37 @@
+## 1. Original Messy Sample Table
+
+| Order ID | Order Date | Product | State | Revenue |
+| --- | --- | --- | --- | --- |
+| ORD-101 | 2026-01-14 | Wireless Mouse | Colorado | $1,250.00 |
+| ORD-102 | 02/03/2026 | USB-C Hub | co | $480 |
+| ORD-103 | March 5, 2026 | Standing Desk Mat | TX |  |
+| ORD-104 | 04/05/2026 | Mechanical Keyboard | Texas | $2,190.50 |
+| ORD-105 | 2026/05/19 |  | NY | $850.00 |
+| ORD-106 | 06-12-2026 | Webcam 1080p | New York | 640.00 |
+| ORD-107 | 07/08/2026 | Monitor Arm | ca | $1,120.75 |
+| ORD-108 | 2026-08-22 | Laptop Stand | Calif. | $930 |
+
+---
+
+## 2. Cleaned, Paste-Ready Table
+
+| Order ID | Order Date | Product | State | Revenue |
+| --- | --- | --- | --- | --- |
+| ORD-101 | 01-14-2026 | wireless mouse | CO | 1250.00 |
+| ORD-102 | 02-03-2026 | usb-c hub | CO | 480 |
+| ORD-103 | 03-05-2026 | standing desk mat | TX |  |
+| ORD-104 | 04-05-2026 | mechanical keyboard | TX | 2190.50 |
+| ORD-105 | 05-19-2026 |  | NY | 850.00 |
+| ORD-106 | 06-12-2026 | webcam 1080p | NY | 640.00 |
+| ORD-107 | 07-08-2026 | monitor arm | CA | 1120.75 |
+| ORD-108 | 08-22-2026 | laptop stand | CA | 930 |
+
+---
+
+## 3. Audit & Manual Verification Notes
+
+* **Row Count Check:** The cleaned table contains **8 rows**, matching the original 8-row sample table with no rows dropped or duplicated.
+* **ORD-103 (Missing Revenue):** `Revenue` is blank in the raw data and left blank in the cleaned table. Confirm whether the order is pending billing, cancelled, or zero-dollar.
+* **ORD-104 (Ambiguous Date):** `04/05/2026` was parsed as `04-05-2026` (April 5, 2026) under US `MM/DD/YYYY` convention, but could represent May 4, 2026 if entered using `DD/MM/YYYY`.
+* **ORD-105 (Missing Product):** `Product` is blank in the raw data and left blank in the cleaned table. Look up `ORD-105` in the order system to confirm the item sold.
+* **ORD-107 (Ambiguous Date):** `07/08/2026` was standardized to `07-08-2026` (July 8, 2026) under US `MM/DD/YYYY` convention; verify against the source log if `DD/MM/YYYY` formatting is possible.

@@ -1,0 +1,15 @@
+You're a Data Analyst. First, create a small, realistic 8-row sample sales table 
+with common spreadsheet mistakes (extra spaces, mixed date formats, inconsistent 
+state names, dollar signs/commas in numbers, and a couple of blank cells).
+
+Then, clean the table by trimming extra spaces, standardizing dates to MM-DD-YYYY, 
+converting states to uppercase 2-letter codes, using lowercase for product names, and 
+removing dollar signs or commas from numbers. Do not guess missing values, leave 
+blank cells empty and flag them.
+
+Output:
+1. The original messy sample table.
+2. The cleaned, paste-ready table.
+3. A short bullet list of rows with missing or ambiguous values to double-check, 
+plus a quick check confirming row count matches and noting any values that need 
+manual verification.
